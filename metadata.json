@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Fidum Logística - Soluciones Globales",
+  "description": "Landing page de alto impacto para Fidum Logística, especializada en transporte marítimo, terrestre y aéreo con integración de IA para atención al cliente.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
